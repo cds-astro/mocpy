@@ -5,6 +5,7 @@
 [![Build/Test status](https://github.com/cds-astro/mocpy/actions/workflows/test.yml/badge.svg)](https://github.com/cds-astro/mocpy/actions/workflows/test.yml)
 [![Doc](https://img.shields.io/badge/Documentation-link-green.svg)](https://cds-astro.github.io/mocpy/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15517957.svg)](https://doi.org/10.5281/zenodo.15517957)
+[![pyOpenSci Peer-Reviewed](https://pyopensci.org/badges/peer-reviewed.svg)](https://github.com/pyOpenSci/software-review/issues/issue-number)
 
 <img align="right" width="200px" alt="mocpy's logo" src="./docs/_static/MOCpy-light.svg">
 
